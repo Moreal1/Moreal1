@@ -28,13 +28,10 @@ Passionate about technology, software development, networking, and digital solut
 
 * React
 * Bootstrap
-* Tailwind CSS
 
 ### Backend
 
 * Node.js
-* Express.js
-* Laravel
 
 ### Databases
 

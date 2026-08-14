@@ -1,18 +1,18 @@
-# 👋 Hi, I'm Serigne Mor Mbaye (Moreal1)
+Hi, I'm Serigne Mor Mbaye (Moreal1)
 
 💻 **Full-Stack Developer | IT Support Specialist | System Administrator | Graphic Designer**
 
 Passionate about technology, software development, networking, and digital solutions. I enjoy building web applications, automating business processes, and creating modern user experiences.
 
-## 🚀 About Me
+## About Me
 
-* 👀 Interested in **Web Development, Mobile Apps, AI, DevOps, Cloud Computing, Cybersecurity, and Game Development**
-* 🌱 Currently learning **React, Node.js, Docker, Wordpress, Unity 3D (C#), and Cloud Infrastructure**
-* 💼 Working on **CRM Systems, E-commerce Solutions, and Business Automation**
-* 🤝 Looking to collaborate on **Open Source Projects, Freelance Missions, and Full-Time Opportunities**
-* 🎯 Always improving my skills and exploring new technologies.
+* Interested in **Web Development, Mobile Apps, AI, DevOps, Cloud Computing, Cybersecurity, and Game Development**
+* Currently learning **React, Node.js, Docker, Wordpress, Unity 3D (C#), and Cloud Infrastructure**
+* Working on **CRM Systems, E-commerce Solutions, and Business Automation**
+* Looking to collaborate on **Open Source Projects, Freelance Missions, and Full-Time Opportunities**
+* Always improving my skills and exploring new technologies.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -59,17 +59,17 @@ Passionate about technology, software development, networking, and digital solut
 * Figma
 * OBS Studio
 
-## 📈 Current Projects
+## Current Projects
 
-* 🛒 E-commerce & CRM Solutions
-* 📦 Inventory Management System
-* 🎮 Unity Game Development
-* 🤖 AI & Automation Tools
+* E-commerce & CRM Solutions
+* Inventory Management System
+* Unity Game Development
+* AI & Automation Tools
 
-## 📫 Contact
+## Contact
 
-📧 **Email:** [serignemormbaye28@gmail.com](mailto:serignemormbaye28@gmail.com)
+**Email:** [serignemormbaye28@gmail.com](mailto:serignemormbaye28@gmail.com)
 
 ---
 
-⭐ Feel free to explore my repositories and don't hesitate to connect or collaborate!
+Feel free to explore my repositories and don't hesitate to connect or collaborate!
